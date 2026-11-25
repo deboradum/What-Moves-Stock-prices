@@ -1,0 +1,12 @@
+# Data sources
+
+The four tables share 14 financial data files fetched by `download.py`. The exact URLs, retrieval times and checksums are in `data/provenance.json`. For date ranges and missing months in your prepared data, see `data/processed/coverage.csv`.
+
+| Input | Source and use |
+| --- | --- |
+| Monthly market return | Kenneth French monthly factors. Tables 1–2 add the risk-free rate back to the market excess return and deflate the total return by CPI. The French portfolio covers eligible stocks across US exchanges, while the paper uses the NYSE. |
+| Monthly dividends | French size portfolios, with and without dividends. Both Table 1 modes combine the three size groups by market capitalization. Table 2 uses the large-stock group (Hi30). The return difference times the prior price index gives an estimated payout, which we deflate by CPI and log. Portfolio coverage, rounded returns and dividend reinvestment timing limit the match to the paper’s NYSE dividends. |
+| Prices and production | FRED CPIAUCNS supplies unadjusted CPI for deflation and monthly inflation. Original Table 1 multiplies monthly inflation by 12. Preparation fills the missing October 2025 CPI with the geometric mean of the adjacent months and flags it. FRED INDPRO supplies seasonally adjusted industrial production in log levels. |
+| Money | NBER Macrohistory m14174a and m14174c supply historical narrow money. Preparation scales it to FRED M1SL at January 1959, uses M1SL thereafter, then takes log real money. Historical measurement timing changes in 1946, and modern M1 has a definition break in May 2020. |
+| Interest rates | FRED AAA supplies the long corporate yield. TB3MS supplies the three-month bill rate from 1934, with M1329AUSM193NNBR Treasury notes and certificates earlier. Original Table 1 substitutes bill auction rates for February 1931–December 1933 from the supplied `references/table1_early_bills.csv` (FRED M1329BUSM193NNBR). Yields are expressed as annual decimals. |
+| Daily S&P prices and returns | Schwert supplies S&P Composite price returns from 4 January 1928 through 2 July 1962, including Saturday sessions. Historical Yahoo closes supply the adjoining dates and FRED SP500 extends the series after 2019. Tables 1–2 use the log monthly mean squared daily return as volatility. Tables 3–4 use signed daily price returns. Download Schwert’s file directly as requested by the [provider](https://www.billschwert.com/dstock.htm). |
