@@ -1,0 +1,50 @@
+date,event,published_pct
+1941-12-08,Pearl Harbor attack,-4.37
+1941-12-09,US declaration of war on Japan,-3.23
+1944-11-08,Roosevelt wins reelection,-0.15
+1945-04-13,Death of Franklin Roosevelt,1.07
+1945-08-06,Hiroshima bombing,0.27
+1945-08-09,Nagasaki bombing and Soviet entry into war against Japan,1.65
+1945-08-17,Japanese surrender,-0.54
+1948-11-03,Truman election victory,-4.61
+1950-06-26,Invasion of South Korea,-5.38
+1950-06-27,US troop commitment in Korea,-1.10
+1952-11-05,Eisenhower election victory,0.28
+1955-09-26,Eisenhower heart attack,-6.62
+1956-11-07,Eisenhower reelection,-1.03
+1960-05-09,U-2 incident,0.09
+1960-11-09,Kennedy election victory,0.44
+1961-04-17,Bay of Pigs invasion,0.47
+1961-04-18,Bay of Pigs follow-up,-0.72
+1961-04-19,Bay of Pigs follow-up,-0.59
+1962-10-23,Cuban missile buildup announced,-2.67
+1962-10-24,Soviet response on Cuba,3.22
+1962-10-29,Cuban missile settlement,2.16
+1963-11-22,Kennedy assassination,-2.81
+1963-11-26,Johnson transition,3.98
+1964-08-04,Gulf of Tonkin incident,-1.25
+1964-11-04,Johnson election victory,-0.05
+1968-04-01,Johnson withdrawal and Vietnam policy change,2.53
+1968-06-05,Robert Kennedy shooting,-0.49
+1968-11-06,Nixon election victory,0.16
+1971-08-16,Nixon economic program,3.21
+1972-11-08,Nixon reelection,0.55
+1973-04-30,Watergate resignations,-0.24
+1973-06-25,John Dean testimony,-1.40
+1973-10-10,Agnew resignation,-0.83
+1976-11-03,Carter election victory,-1.14
+1979-07-25,Volcker appointment,1.09
+1979-10-06,Federal Reserve policy change,-1.25
+1979-12-26,Soviet invasion of Afghanistan,0.11
+1980-04-26,Iran hostage rescue attempt,0.73
+1980-11-05,Reagan election victory,1.77
+1981-03-30,Reagan shooting,-0.27
+1981-03-31,Reopening after Reagan shooting,1.28
+1983-10-24,Attack on US Marines in Beirut,0.02
+1983-10-25,US invasion of Grenada,0.29
+1984-11-07,Reagan reelection,1.09
+1985-12-18,House tax reform vote,-0.40
+1986-04-29,Chernobyl disaster,-1.06
+1986-04-30,Chernobyl follow-up,-2.07
+1986-05-07,Senate committee tax reform vote,-0.49
+1987-06-02,Greenspan nomination,-0.47
