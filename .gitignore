@@ -1,9 +1,5 @@
 __pycache__/
 data/
-data_backup/
-outputs/
-outputs_old/
-references/
 
 .ruff_cache
 .DS_Store
