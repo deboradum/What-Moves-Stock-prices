@@ -1,5 +1,7 @@
 # What Moves Stock Prices? - A reproduction
 
+A reproduction of [What moves stock prices?](https://www.nber.org/system/files/working_papers/w2538/w2538.pdf). I reproduce both the original results and I apply the same techniques to a contemporary market snapshot.
+
 ## Reproduce from scratch
 
 From the project directory, start with the supplied CSVs in `references/`. Install the dependencies, download the financial data, and build the monthly panel in this order:
